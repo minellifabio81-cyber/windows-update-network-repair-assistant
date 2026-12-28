@@ -23,7 +23,7 @@ Sul commit GitHub 04f33298cb8cbb333746b6a174d244b57dfb663a sono passati Ubuntu e
 
 ## Prove aperte
 
-- Riparazione nativa WURA RestoreHealth con Component Store inizialmente REPAIRABLE e successiva conferma HEALTHY in ambiente isolato.
+- RestoreHealth è limitato alla simulazione per scelta del titolare. La CI Windows esegue le fixture esistenti del flusso su CMD con DISM e SFC sostituiti da risposte sintetiche. Il danno reale e la riparazione nativa non sono nel perimetro di certificazione di questo candidato.
 - Provenienza della distribuzione privilegiata e verifica dei diritti di redistribuzione.
 - Distinta del pacchetto di distribuzione, GitHub Actions sul commit destinato al rilascio e verifica dell’asset definitivo. I manifest attestano la coerenza del contenuto.
 - Il reset Winsock opzionale di WURA su Windows 11 ha riportato successo e connettività dopo il riavvio. L’equivalenza completa del catalogo rimane una verifica distinta.

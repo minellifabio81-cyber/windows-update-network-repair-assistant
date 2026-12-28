@@ -40,3 +40,22 @@ jobs:
             [void][System.Management.Automation.Language.Parser]::ParseFile($source.FullName, [ref]$tokens, [ref]$errors)
             if ($errors.Count) { throw ('PowerShell syntax error in ' + $source.FullName + ': ' + ($errors -join '; ')) }
           }
+      - name: Simulate the WURA RestoreHealth flow on Windows CMD
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & ./.github/tests/Test-WuraRestoreHealthFlow.ps1
+  candidate-package:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/integration/reconstructed-candidate'
+    needs: [verify, windows-fixtures]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Build and verify ZIP from exact commit
+        run: bash .github/tests/package-candidate.sh "$RUNNER_TEMP/wura-nra-package"
+      - name: Store private CI artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: WURA-NRA-MIT-candidate
+          path: ${{ runner.temp }}/wura-nra-package/*
+          if-no-files-found: error
