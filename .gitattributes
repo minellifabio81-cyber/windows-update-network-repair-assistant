@@ -1,0 +1,2 @@
+# Release files are byte-pinned; disable content normalization.
+* -text -filter -ident

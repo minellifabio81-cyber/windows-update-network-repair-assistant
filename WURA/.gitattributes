@@ -1,0 +1,3 @@
+payload/** -text -filter -ident
+PAYLOAD-SHA256.txt -text
+tools/Wura-CmdBridge.cmd -text -filter -ident

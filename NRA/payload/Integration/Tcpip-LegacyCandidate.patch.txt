@@ -1,0 +1,77 @@
+--- a/Integration/NetworkTcpipProbe.ps1
++++ b/Integration/NetworkTcpipProbe.ps1
+@@ -1,3 +1,46 @@
++function Invoke-BoundedNativeProcess {
++ [CmdletBinding()]param([Parameter(Mandatory)][Diagnostics.ProcessStartInfo]$StartInfo,[Parameter(Mandatory)][IO.Stream]$Stdout,[Parameter(Mandatory)][IO.Stream]$Stderr,[ValidateRange(1,180)][int]$TimeoutSeconds=90,[ValidateRange(1,16777216)][int]$MaxBytes=16777216,[scriptblock]$Inspect)
++ if($StartInfo.UseShellExecute -or -not $StartInfo.RedirectStandardOutput -or -not $StartInfo.RedirectStandardError -or -not $StartInfo.RedirectStandardInput){throw 'NATIVE_CAPTURE_INVALID_START_INFO'}
++ if(-not $Stdout.CanWrite -or -not $Stderr.CanWrite -or [object]::ReferenceEquals($Stdout,$Stderr)){throw 'NATIVE_CAPTURE_INVALID_SINK'}
++ $p=[Diagnostics.Process]::new();$p.StartInfo=$StartInfo;$started=$false
++ $clock=[Diagnostics.Stopwatch]::StartNew();$budget=$TimeoutSeconds*1000
++ try{
++  if(-not $p.Start()){throw 'NATIVE_CAPTURE_START_FAILED'};$started=$true
++  $p.StandardInput.Close()
++  $readers=@($p.StandardOutput.BaseStream,$p.StandardError.BaseStream)
++  $sinks=@($Stdout,$Stderr);$buffers=@([byte[]]::new(8192),[byte[]]::new(8192))
++  $tasks=@($null,$null);$done=@($false,$false);$counts=@([long]0,[long]0)
++  for($i=0;$i -lt 2;$i++){$tasks[$i]=$readers[$i].ReadAsync($buffers[$i],0,$buffers[$i].Length)}
++  while(-not ($done[0] -and $done[1])){
++   if($clock.ElapsedMilliseconds -ge $budget){throw 'NATIVE_CAPTURE_TIMEOUT_RESULT_UNCERTAIN'}
++   if($null -ne $Inspect){& $Inspect | Out-Null}
++   $progress=$false
++   for($i=0;$i -lt 2;$i++){
++    if($done[$i] -or -not $tasks[$i].IsCompleted){continue}
++    $progress=$true;$n=$tasks[$i].GetAwaiter().GetResult()
++    if($n -eq 0){$done[$i]=$true;continue}
++    if($counts[$i]+$n -gt $MaxBytes){throw $(if($i -eq 0){'NATIVE_CAPTURE_STDOUT_LIMIT_RESULT_UNCERTAIN'}else{'NATIVE_CAPTURE_STDERR_LIMIT_RESULT_UNCERTAIN'})}
++    $sinks[$i].Write($buffers[$i],0,$n);$counts[$i]+=$n
++    $tasks[$i]=$readers[$i].ReadAsync($buffers[$i],0,$buffers[$i].Length)
++   }
++   if(-not $progress){[Threading.Thread]::Sleep(10)}
++  }
++  # A child can close both pipes before exiting; maintain the time limit and inspection.
++  while(-not $p.HasExited){
++   if($clock.ElapsedMilliseconds -ge $budget){throw 'NATIVE_CAPTURE_TIMEOUT_RESULT_UNCERTAIN'}
++   if($null -ne $Inspect){& $Inspect | Out-Null}
++   [void]$p.WaitForExit(20)
++  }
++  if($clock.ElapsedMilliseconds -ge $budget){throw 'NATIVE_CAPTURE_TIMEOUT_RESULT_UNCERTAIN'}
++  if($null -ne $Inspect){& $Inspect | Out-Null}
++  $Stdout.Flush();$Stderr.Flush()
++  [pscustomobject]@{ExitCode=$p.ExitCode;StdoutBytes=$counts[0];StderrBytes=$counts[1]}
++ }finally{
++  if($started){try{
++   if(-not $p.HasExited){$p.Kill();if(-not $p.WaitForExit(3000)){throw 'Process exit not observed'}}
++  }catch{throw 'NATIVE_CAPTURE_TERMINATION_UNCONFIRMED'}finally{$p.Dispose()}}else{$p.Dispose()}
++ }
++}
+ # Shared Tcpip execution adapter, experimental VM-only protected host.
+ # No command-string input, no automatic repair, no catalog replay.
+ function Invoke-TcpipNativeCapture([string]$Operation,[string]$Stamp) {
+@@ -16,7 +59,7 @@
+         $h=[IO.File]::Open($resetLog,[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::None);try{$h.Flush($true)}finally{$h.Dispose()}
+         Set-ProtectedRecordOwner $resetLog;Assert-ProtectedPath $resetLog $false
+     }
+-    $o=$null;$e=$null;$p=$null
++    $o=$null;$e=$null
+     try{
+         # Reserve files before executing the command; preserve original bytes, never guess OEM/ANSI.
+         foreach($file in @($out,$err)){
+@@ -28,15 +71,9 @@
+         $e=[IO.File]::Open($err,[IO.FileMode]::Open,[IO.FileAccess]::Write,[IO.FileShare]::Read)
+         $si=[Diagnostics.ProcessStartInfo]::new();$si.FileName=$exe;$si.Arguments=$arguments;$si.WorkingDirectory=$script:Backups
+         $si.UseShellExecute=$false;$si.CreateNoWindow=$true;$si.RedirectStandardOutput=$true;$si.RedirectStandardError=$true;$si.RedirectStandardInput=$true
+-        $p=[Diagnostics.Process]::new();$p.StartInfo=$si
+-        if(-not $p.Start()){throw 'netsh not started'}
+-        $p.StandardInput.Close()
+-        $ot=$p.StandardOutput.BaseStream.CopyToAsync($o);$et=$p.StandardError.BaseStream.CopyToAsync($e)
+-        if(-not $p.WaitForExit(90000)){if(-not $p.HasExited){$p.Kill()};[void]$p.WaitForExit(5000);throw 'netsh timed out; result uncertain'}
+-        if(-not [Threading.Tasks.Task]::WaitAll([Threading.Tasks.Task[]]@($ot,$et),5000)){throw 'netsh output incomplete'}
+-        $rc=$p.ExitCode;$o.Flush($true);$e.Flush($true)
+-        if($o.Length -gt 16777216 -or $e.Length -gt 16777216){throw 'netsh output exceeds policy'}
+-    }finally{if($null -ne $p){$p.Dispose()};if($null -ne $o){$o.Dispose()};if($null -ne $e){$e.Dispose()}}
++        $capture=Invoke-BoundedNativeProcess -StartInfo $si -Stdout $o -Stderr $e -TimeoutSeconds 90 -Inspect { if($Operation -ceq 'RESET'){Assert-ProtectedPath $resetLog $false;if(([IO.FileInfo]::new($resetLog)).Length -gt 16777216){throw 'NATIVE_RESET_LOG_LIMIT_RESULT_UNCERTAIN'}} }
++        $rc=$capture.ExitCode;$o.Flush($true);$e.Flush($true)
++    }finally{if($null -ne $o){$o.Dispose()};if($null -ne $e){$e.Dispose()}}
+     foreach($file in @($out,$err)){Assert-ProtectedPath $file $false}
+     $logSha='';if($Operation -ceq 'RESET'){Assert-ProtectedPath $resetLog $false;if(([IO.FileInfo]::new($resetLog)).Length -gt 16777216){throw 'Reset log too large'};$logSha=(Get-FileHash -LiteralPath $resetLog -Algorithm SHA256 -ErrorAction Stop).Hash.ToLowerInvariant()}
+     [pscustomobject]@{LogSha=$logSha;ExitCode=$rc;StdoutSha=(Get-FileHash -LiteralPath $out -Algorithm SHA256 -ErrorAction Stop).Hash.ToLowerInvariant();StderrSha=(Get-FileHash -LiteralPath $err -Algorithm SHA256 -ErrorAction Stop).Hash.ToLowerInvariant();StdoutBytes=([IO.FileInfo]::new($out)).Length;StderrBytes=([IO.FileInfo]::new($err)).Length}

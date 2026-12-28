@@ -1,0 +1,14 @@
+name: Combined payload integrity
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - run: sha256sum --strict -c SHA256SUMS.txt
+      - run: python3 WURA/tools/verify_payload.py
+      - run: python3 WURA/payload/Sorgenti/verifica_integrita.py
+      - run: python3 NRA/tools/verify_payload.py
+      - run: cd NRA && sha256sum --strict -c ENGINEERING-SHA256.txt

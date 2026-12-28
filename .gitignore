@@ -1,0 +1,14 @@
+# Generated or private diagnostic material; never commit reports.
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.sha256
+EVIDENZE/
+local-evidence/
+Evidenze_Laboratorio/
+WURA_dev6_Preflight_*.txt
+WURA_RC15_2_Report_*.txt
+NRA_WinsockTransport_*.json
+NRA_Windows*.json
+COLLAUDO_*.zip

@@ -1,0 +1,48 @@
+import copy, importlib.util, json, pathlib, sys
+sys.dont_write_bytecode=True
+p=pathlib.Path(__file__).with_name('Review-TransportCatalog.py');spec=importlib.util.spec_from_file_location('review',p);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+R='TRANSPORT_ID_RENUMBERING_OBSERVED_REVIEW';E='TRANSPORT_FIELDS_EQUAL_OBSERVED_REVIEW';D='TRANSPORT_STRUCTURAL_DIFFERENCE_REVIEW';U='TRANSPORT_UNVERIFIED_REVIEW'
+def row(arch,cid,name):return dict(Architecture=arch,CatalogEntryId=cid,ProviderId='12345678-1234-1234-1234-123456789abc',ProviderPath=r'%SystemRoot%\System32\example.dll',Name=name,ServiceFlags=[1,2,3,4],ProviderFlags=2,ChainLength=1,ChainEntries=[cid,0,0,0,0,0,0],ProtocolFields=[2,2,16,16,1,6,0,0,0],MessageSize=0,ProviderReserved=0)
+def report():return dict(Schema='nra-winsock-transport/1',Scope='TRANSPORT_ONLY_READ_ONLY',MachineBinding='a'*64,Build='19045',CollectedUtc='2026-01-02T10:00:00.0000001Z',SourceSHA256='b'*64,TwoObservationsEqual=True,Rows=[row(64,1001,'Synthetic TCP'),row(64,1002,'Synthetic Unicode é'),row(32,1001,'Synthetic TCP')],**m.FLAGS)
+def data(x):return json.dumps(x,ensure_ascii=False).encode('utf-8')
+a=report();b=copy.deepcopy(a);b['CollectedUtc']='2026-01-02T10:00:00.0000002Z';b['Rows'][1]['CatalogEntryId']=1005;b['Rows'][1]['ChainEntries'][0]=1005
+count=0
+def check(name,x,y,status,changes=None):
+ global count
+ r=m.compare(x if isinstance(x,bytes) else data(x),y if isinstance(y,bytes) else data(y));assert r['Status']==status,(name,r);assert all(type(r[k]) is type(v) and r[k]==v for k,v in m.FLAGS.items()),(name,r);assert changes is None or len(r['Changes'])==changes,(name,r);count+=1;print('PASS',name)
+def edit(fn):c=copy.deepcopy(b);fn(c);return c
+check('exact_fields',a,a,E,0);check('renumber',a,b,R,1);check('utf16_bom',a,data(b).decode().encode('utf-16'),R,1)
+check('utf8_bom',a,b'\xef\xbb\xbf'+data(b),R,1)
+check('provider_path',a,edit(lambda x:x['Rows'][2].update(ProviderPath=r'C:\other.dll')),D,0)
+check('provider_name',a,edit(lambda x:x['Rows'][2].update(Name='Other')),D,0)
+check('protocol',a,edit(lambda x:x['Rows'][0]['ProtocolFields'].__setitem__(5,17)),D,0)
+check('service_flags',a,edit(lambda x:x['Rows'][2]['ServiceFlags'].__setitem__(0,42)),D,0)
+check('provider_flags',a,edit(lambda x:x['Rows'][2].update(ProviderFlags=1)),D,0)
+check('reserved',a,edit(lambda x:x['Rows'][2].update(ProviderReserved=1)),D,0)
+check('unused_chain_slot',a,edit(lambda x:x['Rows'][2]['ChainEntries'].__setitem__(3,1)),D,0)
+check('zero_self_chain_diff',a,edit(lambda x:x['Rows'][1]['ChainEntries'].__setitem__(0,0)),D,0)
+check('complex_chain',a,edit(lambda x:x['Rows'][1].update(ChainLength=2,ChainEntries=[1001,1005,0,0,0,0,0])),D,0)
+check('dangling_chain',a,edit(lambda x:x['Rows'][1].update(ChainLength=2,ChainEntries=[1001,9999,0,0,0,0,0])),U)
+check('base_wrong_id',a,edit(lambda x:x['Rows'][1]['ChainEntries'].__setitem__(0,1234)),U)
+check('duplicate_id',a,edit(lambda x:x['Rows'][1].update(CatalogEntryId=1001,ChainEntries=[1001,0,0,0,0,0,0])),U)
+check('missing_32',a,edit(lambda x:x['Rows'].pop()),U)
+check('reordered_within_arch',a,edit(lambda x:x['Rows'].__setitem__(slice(0,2),list(reversed(x['Rows'][:2])))),D,0)
+check('architecture_order',a,edit(lambda x:x['Rows'].reverse()),U)
+check('duplicate_identity',a,edit(lambda x:x['Rows'][1].update(Name=x['Rows'][0]['Name'])),U)
+check('machine_mismatch',a,edit(lambda x:x.update(MachineBinding='c'*64)),U)
+check('source_mismatch',a,edit(lambda x:x.update(SourceSHA256='c'*64)),U)
+check('build_mismatch',a,edit(lambda x:x.update(Build='26300')),U)
+check('chronology_100ns',b,a,U)
+check('unstable',a,edit(lambda x:x.update(TwoObservationsEqual=False)),U)
+for k in m.FLAGS:check('authority_'+k,a,edit(lambda x:x.update({k:True if k!='MutationCommands' else 1})),U)
+check('bool_id',a,edit(lambda x:x['Rows'][0].update(CatalogEntryId=True)),U)
+check('bool_count',a,edit(lambda x:x.update(MutationCommands=False)),U)
+check('invalid_guid',a,edit(lambda x:x['Rows'][0].update(ProviderId='bad')),U)
+check('invalid_vector',a,edit(lambda x:x['Rows'][0].update(ServiceFlags=[1,2])),U)
+check('control_string',a,edit(lambda x:x['Rows'][0].update(Name='A\x00B')),U)
+check('unknown_field',a,edit(lambda x:x['Rows'][0].update(Unexpected=0)),U)
+check('duplicate_json',a,data(b).replace(b'"Schema":',b'"Schema":"x","Schema":',1),U)
+check('oversize',a,b'x'*(m.MAX+1),U)
+check('empty',a,b'',U)
+check('invalid_encoding',a,b'\xff',U)
+print(f'TOTAL={count} PASS={count} FAIL=0')

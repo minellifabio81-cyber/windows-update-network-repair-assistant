@@ -1,0 +1,490 @@
+2026-01-02 10:00:00, SYNTHETIC Fixture 00000000 [SR] Synthetic fixture marker
+2026-01-02 10:00:01, SYNTHETIC Fixture 00000001 [SR] Verifying 37 components
+2026-01-02 10:00:02, SYNTHETIC Fixture 00000002 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:03, SYNTHETIC Fixture 00000003 [SR] Verify complete
+2026-01-02 10:00:04, SYNTHETIC Fixture 00000004 [SR] Verifying 38 components
+2026-01-02 10:00:05, SYNTHETIC Fixture 00000005 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:06, SYNTHETIC Fixture 00000006 [SR] Verify complete
+2026-01-02 10:00:07, SYNTHETIC Fixture 00000007 [SR] Verifying 39 components
+2026-01-02 10:00:08, SYNTHETIC Fixture 00000008 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:09, SYNTHETIC Fixture 00000009 [SR] Verify complete
+2026-01-02 10:00:10, SYNTHETIC Fixture 0000000a [SR] Verifying 40 components
+2026-01-02 10:00:11, SYNTHETIC Fixture 0000000b [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:12, SYNTHETIC Fixture 0000000c [SR] Verify complete
+2026-01-02 10:00:13, SYNTHETIC Fixture 0000000d [SR] Verifying 41 components
+2026-01-02 10:00:14, SYNTHETIC Fixture 0000000e [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:15, SYNTHETIC Fixture 0000000f [SR] Verify complete
+2026-01-02 10:00:16, SYNTHETIC Fixture 00000010 [SR] Verifying 42 components
+2026-01-02 10:00:17, SYNTHETIC Fixture 00000011 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:18, SYNTHETIC Fixture 00000012 [SR] Verify complete
+2026-01-02 10:00:19, SYNTHETIC Fixture 00000013 [SR] Verifying 43 components
+2026-01-02 10:00:20, SYNTHETIC Fixture 00000014 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:21, SYNTHETIC Fixture 00000015 [SR] Verify complete
+2026-01-02 10:00:22, SYNTHETIC Fixture 00000016 [SR] Verifying 44 components
+2026-01-02 10:00:23, SYNTHETIC Fixture 00000017 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:24, SYNTHETIC Fixture 00000018 [SR] Verify complete
+2026-01-02 10:00:25, SYNTHETIC Fixture 00000019 [SR] Verifying 45 components
+2026-01-02 10:00:26, SYNTHETIC Fixture 0000001a [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:27, SYNTHETIC Fixture 0000001b [SR] Verify complete
+2026-01-02 10:00:28, SYNTHETIC Fixture 0000001c [SR] Verifying 46 components
+2026-01-02 10:00:29, SYNTHETIC Fixture 0000001d [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:30, SYNTHETIC Fixture 0000001e [SR] Verify complete
+2026-01-02 10:00:31, SYNTHETIC Fixture 0000001f [SR] Verifying 47 components
+2026-01-02 10:00:32, SYNTHETIC Fixture 00000020 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:33, SYNTHETIC Fixture 00000021 [SR] Verify complete
+2026-01-02 10:00:34, SYNTHETIC Fixture 00000022 [SR] Verifying 37 components
+2026-01-02 10:00:35, SYNTHETIC Fixture 00000023 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:36, SYNTHETIC Fixture 00000024 [SR] Verify complete
+2026-01-02 10:00:37, SYNTHETIC Fixture 00000025 [SR] Verifying 38 components
+2026-01-02 10:00:38, SYNTHETIC Fixture 00000026 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:39, SYNTHETIC Fixture 00000027 [SR] Verify complete
+2026-01-02 10:00:40, SYNTHETIC Fixture 00000028 [SR] Verifying 39 components
+2026-01-02 10:00:41, SYNTHETIC Fixture 00000029 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:42, SYNTHETIC Fixture 0000002a [SR] Verify complete
+2026-01-02 10:00:43, SYNTHETIC Fixture 0000002b [SR] Verifying 40 components
+2026-01-02 10:00:44, SYNTHETIC Fixture 0000002c [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:45, SYNTHETIC Fixture 0000002d [SR] Verify complete
+2026-01-02 10:00:46, SYNTHETIC Fixture 0000002e [SR] Verifying 41 components
+2026-01-02 10:00:47, SYNTHETIC Fixture 0000002f [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:48, SYNTHETIC Fixture 00000030 [SR] Verify complete
+2026-01-02 10:00:49, SYNTHETIC Fixture 00000031 [SR] Verifying 42 components
+2026-01-02 10:00:50, SYNTHETIC Fixture 00000032 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:51, SYNTHETIC Fixture 00000033 [SR] Verify complete
+2026-01-02 10:00:52, SYNTHETIC Fixture 00000034 [SR] Verifying 43 components
+2026-01-02 10:00:53, SYNTHETIC Fixture 00000035 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:54, SYNTHETIC Fixture 00000036 [SR] Verify complete
+2026-01-02 10:00:55, SYNTHETIC Fixture 00000037 [SR] Verifying 44 components
+2026-01-02 10:00:56, SYNTHETIC Fixture 00000038 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:00:57, SYNTHETIC Fixture 00000039 [SR] Verify complete
+2026-01-02 10:00:58, SYNTHETIC Fixture 0000003a [SR] Verifying 45 components
+2026-01-02 10:00:59, SYNTHETIC Fixture 0000003b [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:00, SYNTHETIC Fixture 0000003c [SR] Verify complete
+2026-01-02 10:01:01, SYNTHETIC Fixture 0000003d [SR] Verifying 46 components
+2026-01-02 10:01:02, SYNTHETIC Fixture 0000003e [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:03, SYNTHETIC Fixture 0000003f [SR] Verify complete
+2026-01-02 10:01:04, SYNTHETIC Fixture 00000040 [SR] Verifying 47 components
+2026-01-02 10:01:05, SYNTHETIC Fixture 00000041 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:06, SYNTHETIC Fixture 00000042 [SR] Verify complete
+2026-01-02 10:01:07, SYNTHETIC Fixture 00000043 [SR] Verifying 37 components
+2026-01-02 10:01:08, SYNTHETIC Fixture 00000044 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:09, SYNTHETIC Fixture 00000045 [SR] Verify complete
+2026-01-02 10:01:10, SYNTHETIC Fixture 00000046 [SR] Verifying 38 components
+2026-01-02 10:01:11, SYNTHETIC Fixture 00000047 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:12, SYNTHETIC Fixture 00000048 [SR] Verify complete
+2026-01-02 10:01:13, SYNTHETIC Fixture 00000049 [SR] Verifying 39 components
+2026-01-02 10:01:14, SYNTHETIC Fixture 0000004a [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:15, SYNTHETIC Fixture 0000004b [SR] Verify complete
+2026-01-02 10:01:16, SYNTHETIC Fixture 0000004c [SR] Verifying 40 components
+2026-01-02 10:01:17, SYNTHETIC Fixture 0000004d [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:18, SYNTHETIC Fixture 0000004e [SR] Verify complete
+2026-01-02 10:01:19, SYNTHETIC Fixture 0000004f [SR] Verifying 41 components
+2026-01-02 10:01:20, SYNTHETIC Fixture 00000050 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:21, SYNTHETIC Fixture 00000051 [SR] Verify complete
+2026-01-02 10:01:22, SYNTHETIC Fixture 00000052 [SR] Verifying 42 components
+2026-01-02 10:01:23, SYNTHETIC Fixture 00000053 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:24, SYNTHETIC Fixture 00000054 [SR] Verify complete
+2026-01-02 10:01:25, SYNTHETIC Fixture 00000055 [SR] Verifying 43 components
+2026-01-02 10:01:26, SYNTHETIC Fixture 00000056 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:27, SYNTHETIC Fixture 00000057 [SR] Verify complete
+2026-01-02 10:01:28, SYNTHETIC Fixture 00000058 [SR] Verifying 44 components
+2026-01-02 10:01:29, SYNTHETIC Fixture 00000059 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:30, SYNTHETIC Fixture 0000005a [SR] Verify complete
+2026-01-02 10:01:31, SYNTHETIC Fixture 0000005b [SR] Verifying 45 components
+2026-01-02 10:01:32, SYNTHETIC Fixture 0000005c [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:33, SYNTHETIC Fixture 0000005d [SR] Verify complete
+2026-01-02 10:01:34, SYNTHETIC Fixture 0000005e [SR] Verifying 46 components
+2026-01-02 10:01:35, SYNTHETIC Fixture 0000005f [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:36, SYNTHETIC Fixture 00000060 [SR] Verify complete
+2026-01-02 10:01:37, SYNTHETIC Fixture 00000061 [SR] Verifying 47 components
+2026-01-02 10:01:38, SYNTHETIC Fixture 00000062 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:39, SYNTHETIC Fixture 00000063 [SR] Verify complete
+2026-01-02 10:01:40, SYNTHETIC Fixture 00000064 [SR] Verifying 37 components
+2026-01-02 10:01:41, SYNTHETIC Fixture 00000065 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:42, SYNTHETIC Fixture 00000066 [SR] Verify complete
+2026-01-02 10:01:43, SYNTHETIC Fixture 00000067 [SR] Verifying 38 components
+2026-01-02 10:01:44, SYNTHETIC Fixture 00000068 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:45, SYNTHETIC Fixture 00000069 [SR] Verify complete
+2026-01-02 10:01:46, SYNTHETIC Fixture 0000006a [SR] Verifying 39 components
+2026-01-02 10:01:47, SYNTHETIC Fixture 0000006b [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:48, SYNTHETIC Fixture 0000006c [SR] Verify complete
+2026-01-02 10:01:49, SYNTHETIC Fixture 0000006d [SR] Verifying 40 components
+2026-01-02 10:01:50, SYNTHETIC Fixture 0000006e [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:51, SYNTHETIC Fixture 0000006f [SR] Verify complete
+2026-01-02 10:01:52, SYNTHETIC Fixture 00000070 [SR] Verifying 41 components
+2026-01-02 10:01:53, SYNTHETIC Fixture 00000071 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:54, SYNTHETIC Fixture 00000072 [SR] Verify complete
+2026-01-02 10:01:55, SYNTHETIC Fixture 00000073 [SR] Verifying 42 components
+2026-01-02 10:01:56, SYNTHETIC Fixture 00000074 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:01:57, SYNTHETIC Fixture 00000075 [SR] Verify complete
+2026-01-02 10:01:58, SYNTHETIC Fixture 00000076 [SR] Verifying 43 components
+2026-01-02 10:01:59, SYNTHETIC Fixture 00000077 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:00, SYNTHETIC Fixture 00000078 [SR] Verify complete
+2026-01-02 10:02:01, SYNTHETIC Fixture 00000079 [SR] Verifying 44 components
+2026-01-02 10:02:02, SYNTHETIC Fixture 0000007a [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:03, SYNTHETIC Fixture 0000007b [SR] Verify complete
+2026-01-02 10:02:04, SYNTHETIC Fixture 0000007c [SR] Verifying 45 components
+2026-01-02 10:02:05, SYNTHETIC Fixture 0000007d [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:06, SYNTHETIC Fixture 0000007e [SR] Verify complete
+2026-01-02 10:02:07, SYNTHETIC Fixture 0000007f [SR] Verifying 46 components
+2026-01-02 10:02:08, SYNTHETIC Fixture 00000080 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:09, SYNTHETIC Fixture 00000081 [SR] Verify complete
+2026-01-02 10:02:10, SYNTHETIC Fixture 00000082 [SR] Verifying 47 components
+2026-01-02 10:02:11, SYNTHETIC Fixture 00000083 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:12, SYNTHETIC Fixture 00000084 [SR] Verify complete
+2026-01-02 10:02:13, SYNTHETIC Fixture 00000085 [SR] Verifying 37 components
+2026-01-02 10:02:14, SYNTHETIC Fixture 00000086 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:15, SYNTHETIC Fixture 00000087 [SR] Verify complete
+2026-01-02 10:02:16, SYNTHETIC Fixture 00000088 [SR] Verifying 38 components
+2026-01-02 10:02:17, SYNTHETIC Fixture 00000089 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:18, SYNTHETIC Fixture 0000008a [SR] Verify complete
+2026-01-02 10:02:19, SYNTHETIC Fixture 0000008b [SR] Verifying 39 components
+2026-01-02 10:02:20, SYNTHETIC Fixture 0000008c [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:21, SYNTHETIC Fixture 0000008d [SR] Verify complete
+2026-01-02 10:02:22, SYNTHETIC Fixture 0000008e [SR] Verifying 40 components
+2026-01-02 10:02:23, SYNTHETIC Fixture 0000008f [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:24, SYNTHETIC Fixture 00000090 [SR] Verify complete
+2026-01-02 10:02:25, SYNTHETIC Fixture 00000091 [SR] Verifying 41 components
+2026-01-02 10:02:26, SYNTHETIC Fixture 00000092 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:27, SYNTHETIC Fixture 00000093 [SR] Verify complete
+2026-01-02 10:02:28, SYNTHETIC Fixture 00000094 [SR] Verifying 42 components
+2026-01-02 10:02:29, SYNTHETIC Fixture 00000095 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:30, SYNTHETIC Fixture 00000096 [SR] Verify complete
+2026-01-02 10:02:31, SYNTHETIC Fixture 00000097 [SR] Verifying 43 components
+2026-01-02 10:02:32, SYNTHETIC Fixture 00000098 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:33, SYNTHETIC Fixture 00000099 [SR] Verify complete
+2026-01-02 10:02:34, SYNTHETIC Fixture 0000009a [SR] Verifying 44 components
+2026-01-02 10:02:35, SYNTHETIC Fixture 0000009b [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:36, SYNTHETIC Fixture 0000009c [SR] Verify complete
+2026-01-02 10:02:37, SYNTHETIC Fixture 0000009d [SR] Verifying 45 components
+2026-01-02 10:02:38, SYNTHETIC Fixture 0000009e [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:39, SYNTHETIC Fixture 0000009f [SR] Verify complete
+2026-01-02 10:02:40, SYNTHETIC Fixture 000000a0 [SR] Verifying 46 components
+2026-01-02 10:02:41, SYNTHETIC Fixture 000000a1 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:42, SYNTHETIC Fixture 000000a2 [SR] Verify complete
+2026-01-02 10:02:43, SYNTHETIC Fixture 000000a3 [SR] Verifying 47 components
+2026-01-02 10:02:44, SYNTHETIC Fixture 000000a4 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:45, SYNTHETIC Fixture 000000a5 [SR] Verify complete
+2026-01-02 10:02:46, SYNTHETIC Fixture 000000a6 [SR] Verifying 37 components
+2026-01-02 10:02:47, SYNTHETIC Fixture 000000a7 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:48, SYNTHETIC Fixture 000000a8 [SR] Verify complete
+2026-01-02 10:02:49, SYNTHETIC Fixture 000000a9 [SR] Verifying 38 components
+2026-01-02 10:02:50, SYNTHETIC Fixture 000000aa [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:51, SYNTHETIC Fixture 000000ab [SR] Verify complete
+2026-01-02 10:02:52, SYNTHETIC Fixture 000000ac [SR] Verifying 39 components
+2026-01-02 10:02:53, SYNTHETIC Fixture 000000ad [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:54, SYNTHETIC Fixture 000000ae [SR] Verify complete
+2026-01-02 10:02:55, SYNTHETIC Fixture 000000af [SR] Verifying 40 components
+2026-01-02 10:02:56, SYNTHETIC Fixture 000000b0 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:02:57, SYNTHETIC Fixture 000000b1 [SR] Verify complete
+2026-01-02 10:02:58, SYNTHETIC Fixture 000000b2 [SR] Verifying 41 components
+2026-01-02 10:02:59, SYNTHETIC Fixture 000000b3 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:00, SYNTHETIC Fixture 000000b4 [SR] Verify complete
+2026-01-02 10:03:01, SYNTHETIC Fixture 000000b5 [SR] Verifying 42 components
+2026-01-02 10:03:02, SYNTHETIC Fixture 000000b6 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:03, SYNTHETIC Fixture 000000b7 [SR] Verify complete
+2026-01-02 10:03:04, SYNTHETIC Fixture 000000b8 [SR] Verifying 43 components
+2026-01-02 10:03:05, SYNTHETIC Fixture 000000b9 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:06, SYNTHETIC Fixture 000000ba [SR] Verify complete
+2026-01-02 10:03:07, SYNTHETIC Fixture 000000bb [SR] Verifying 44 components
+2026-01-02 10:03:08, SYNTHETIC Fixture 000000bc [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:09, SYNTHETIC Fixture 000000bd [SR] Verify complete
+2026-01-02 10:03:10, SYNTHETIC Fixture 000000be [SR] Verifying 45 components
+2026-01-02 10:03:11, SYNTHETIC Fixture 000000bf [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:12, SYNTHETIC Fixture 000000c0 [SR] Verify complete
+2026-01-02 10:03:13, SYNTHETIC Fixture 000000c1 [SR] Verifying 46 components
+2026-01-02 10:03:14, SYNTHETIC Fixture 000000c2 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:15, SYNTHETIC Fixture 000000c3 [SR] Verify complete
+2026-01-02 10:03:16, SYNTHETIC Fixture 000000c4 [SR] Verifying 47 components
+2026-01-02 10:03:17, SYNTHETIC Fixture 000000c5 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:18, SYNTHETIC Fixture 000000c6 [SR] Verify complete
+2026-01-02 10:03:19, SYNTHETIC Fixture 000000c7 [SR] Verifying 37 components
+2026-01-02 10:03:20, SYNTHETIC Fixture 000000c8 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:21, SYNTHETIC Fixture 000000c9 [SR] Verify complete
+2026-01-02 10:03:22, SYNTHETIC Fixture 000000ca [SR] Verifying 38 components
+2026-01-02 10:03:23, SYNTHETIC Fixture 000000cb [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:24, SYNTHETIC Fixture 000000cc [SR] Verify complete
+2026-01-02 10:03:25, SYNTHETIC Fixture 000000cd [SR] Verifying 39 components
+2026-01-02 10:03:26, SYNTHETIC Fixture 000000ce [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:27, SYNTHETIC Fixture 000000cf [SR] Verify complete
+2026-01-02 10:03:28, SYNTHETIC Fixture 000000d0 [SR] Verifying 40 components
+2026-01-02 10:03:29, SYNTHETIC Fixture 000000d1 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:30, SYNTHETIC Fixture 000000d2 [SR] Verify complete
+2026-01-02 10:03:31, SYNTHETIC Fixture 000000d3 [SR] Verifying 41 components
+2026-01-02 10:03:32, SYNTHETIC Fixture 000000d4 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:33, SYNTHETIC Fixture 000000d5 [SR] Verify complete
+2026-01-02 10:03:34, SYNTHETIC Fixture 000000d6 [SR] Verifying 42 components
+2026-01-02 10:03:35, SYNTHETIC Fixture 000000d7 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:36, SYNTHETIC Fixture 000000d8 [SR] Verify complete
+2026-01-02 10:03:37, SYNTHETIC Fixture 000000d9 [SR] Verifying 43 components
+2026-01-02 10:03:38, SYNTHETIC Fixture 000000da [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:39, SYNTHETIC Fixture 000000db [SR] Verify complete
+2026-01-02 10:03:40, SYNTHETIC Fixture 000000dc [SR] Verifying 44 components
+2026-01-02 10:03:41, SYNTHETIC Fixture 000000dd [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:42, SYNTHETIC Fixture 000000de [SR] Verify complete
+2026-01-02 10:03:43, SYNTHETIC Fixture 000000df [SR] Verifying 45 components
+2026-01-02 10:03:44, SYNTHETIC Fixture 000000e0 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:45, SYNTHETIC Fixture 000000e1 [SR] Verify complete
+2026-01-02 10:03:46, SYNTHETIC Fixture 000000e2 [SR] Verifying 46 components
+2026-01-02 10:03:47, SYNTHETIC Fixture 000000e3 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:48, SYNTHETIC Fixture 000000e4 [SR] Verify complete
+2026-01-02 10:03:49, SYNTHETIC Fixture 000000e5 [SR] Verifying 47 components
+2026-01-02 10:03:50, SYNTHETIC Fixture 000000e6 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:51, SYNTHETIC Fixture 000000e7 [SR] Verify complete
+2026-01-02 10:03:52, SYNTHETIC Fixture 000000e8 [SR] Verifying 37 components
+2026-01-02 10:03:53, SYNTHETIC Fixture 000000e9 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:54, SYNTHETIC Fixture 000000ea [SR] Verify complete
+2026-01-02 10:03:55, SYNTHETIC Fixture 000000eb [SR] Verifying 38 components
+2026-01-02 10:03:56, SYNTHETIC Fixture 000000ec [SR] Beginning Verify and Repair transaction
+2026-01-02 10:03:57, SYNTHETIC Fixture 000000ed [SR] Verify complete
+2026-01-02 10:03:58, SYNTHETIC Fixture 000000ee [SR] Verifying 39 components
+2026-01-02 10:03:59, SYNTHETIC Fixture 000000ef [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:00, SYNTHETIC Fixture 000000f0 [SR] Verify complete
+2026-01-02 10:04:01, SYNTHETIC Fixture 000000f1 [SR] Verifying 40 components
+2026-01-02 10:04:02, SYNTHETIC Fixture 000000f2 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:03, SYNTHETIC Fixture 000000f3 [SR] Verify complete
+2026-01-02 10:04:04, SYNTHETIC Fixture 000000f4 [SR] Verifying 41 components
+2026-01-02 10:04:05, SYNTHETIC Fixture 000000f5 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:06, SYNTHETIC Fixture 000000f6 [SR] Verify complete
+2026-01-02 10:04:07, SYNTHETIC Fixture 000000f7 [SR] Verifying 42 components
+2026-01-02 10:04:08, SYNTHETIC Fixture 000000f8 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:09, SYNTHETIC Fixture 000000f9 [SR] Verify complete
+2026-01-02 10:04:10, SYNTHETIC Fixture 000000fa [SR] Verifying 43 components
+2026-01-02 10:04:11, SYNTHETIC Fixture 000000fb [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:12, SYNTHETIC Fixture 000000fc [SR] Verify complete
+2026-01-02 10:04:13, SYNTHETIC Fixture 000000fd [SR] Verifying 44 components
+2026-01-02 10:04:14, SYNTHETIC Fixture 000000fe [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:15, SYNTHETIC Fixture 000000ff [SR] Verify complete
+2026-01-02 10:04:16, SYNTHETIC Fixture 00000100 [SR] Verifying 45 components
+2026-01-02 10:04:17, SYNTHETIC Fixture 00000101 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:18, SYNTHETIC Fixture 00000102 [SR] Verify complete
+2026-01-02 10:04:19, SYNTHETIC Fixture 00000103 [SR] Verifying 46 components
+2026-01-02 10:04:20, SYNTHETIC Fixture 00000104 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:21, SYNTHETIC Fixture 00000105 [SR] Verify complete
+2026-01-02 10:04:22, SYNTHETIC Fixture 00000106 [SR] Verifying 47 components
+2026-01-02 10:04:23, SYNTHETIC Fixture 00000107 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:24, SYNTHETIC Fixture 00000108 [SR] Verify complete
+2026-01-02 10:04:25, SYNTHETIC Fixture 00000109 [SR] Verifying 37 components
+2026-01-02 10:04:26, SYNTHETIC Fixture 0000010a [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:27, SYNTHETIC Fixture 0000010b [SR] Verify complete
+2026-01-02 10:04:28, SYNTHETIC Fixture 0000010c [SR] Verifying 38 components
+2026-01-02 10:04:29, SYNTHETIC Fixture 0000010d [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:30, SYNTHETIC Fixture 0000010e [SR] Verify complete
+2026-01-02 10:04:31, SYNTHETIC Fixture 0000010f [SR] Verifying 39 components
+2026-01-02 10:04:32, SYNTHETIC Fixture 00000110 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:33, SYNTHETIC Fixture 00000111 [SR] Verify complete
+2026-01-02 10:04:34, SYNTHETIC Fixture 00000112 [SR] Verifying 40 components
+2026-01-02 10:04:35, SYNTHETIC Fixture 00000113 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:36, SYNTHETIC Fixture 00000114 [SR] Verify complete
+2026-01-02 10:04:37, SYNTHETIC Fixture 00000115 [SR] Verifying 41 components
+2026-01-02 10:04:38, SYNTHETIC Fixture 00000116 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:39, SYNTHETIC Fixture 00000117 [SR] Verify complete
+2026-01-02 10:04:40, SYNTHETIC Fixture 00000118 [SR] Verifying 42 components
+2026-01-02 10:04:41, SYNTHETIC Fixture 00000119 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:42, SYNTHETIC Fixture 0000011a [SR] Verify complete
+2026-01-02 10:04:43, SYNTHETIC Fixture 0000011b [SR] Verifying 43 components
+2026-01-02 10:04:44, SYNTHETIC Fixture 0000011c [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:45, SYNTHETIC Fixture 0000011d [SR] Verify complete
+2026-01-02 10:04:46, SYNTHETIC Fixture 0000011e [SR] Verifying 44 components
+2026-01-02 10:04:47, SYNTHETIC Fixture 0000011f [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:48, SYNTHETIC Fixture 00000120 [SR] Verify complete
+2026-01-02 10:04:49, SYNTHETIC Fixture 00000121 [SR] Verifying 45 components
+2026-01-02 10:04:50, SYNTHETIC Fixture 00000122 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:51, SYNTHETIC Fixture 00000123 [SR] Verify complete
+2026-01-02 10:04:52, SYNTHETIC Fixture 00000124 [SR] Verifying 46 components
+2026-01-02 10:04:53, SYNTHETIC Fixture 00000125 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:54, SYNTHETIC Fixture 00000126 [SR] Verify complete
+2026-01-02 10:04:55, SYNTHETIC Fixture 00000127 [SR] Verifying 47 components
+2026-01-02 10:04:56, SYNTHETIC Fixture 00000128 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:04:57, SYNTHETIC Fixture 00000129 [SR] Verify complete
+2026-01-02 10:04:58, SYNTHETIC Fixture 0000012a [SR] Verifying 37 components
+2026-01-02 10:04:59, SYNTHETIC Fixture 0000012b [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:00, SYNTHETIC Fixture 0000012c [SR] Verify complete
+2026-01-02 10:05:01, SYNTHETIC Fixture 0000012d [SR] Verifying 38 components
+2026-01-02 10:05:02, SYNTHETIC Fixture 0000012e [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:03, SYNTHETIC Fixture 0000012f [SR] Verify complete
+2026-01-02 10:05:04, SYNTHETIC Fixture 00000130 [SR] Verifying 39 components
+2026-01-02 10:05:05, SYNTHETIC Fixture 00000131 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:06, SYNTHETIC Fixture 00000132 [SR] Verify complete
+2026-01-02 10:05:07, SYNTHETIC Fixture 00000133 [SR] Verifying 40 components
+2026-01-02 10:05:08, SYNTHETIC Fixture 00000134 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:09, SYNTHETIC Fixture 00000135 [SR] Verify complete
+2026-01-02 10:05:10, SYNTHETIC Fixture 00000136 [SR] Verifying 41 components
+2026-01-02 10:05:11, SYNTHETIC Fixture 00000137 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:12, SYNTHETIC Fixture 00000138 [SR] Verify complete
+2026-01-02 10:05:13, SYNTHETIC Fixture 00000139 [SR] Verifying 42 components
+2026-01-02 10:05:14, SYNTHETIC Fixture 0000013a [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:15, SYNTHETIC Fixture 0000013b [SR] Verify complete
+2026-01-02 10:05:16, SYNTHETIC Fixture 0000013c [SR] Verifying 43 components
+2026-01-02 10:05:17, SYNTHETIC Fixture 0000013d [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:18, SYNTHETIC Fixture 0000013e [SR] Verify complete
+2026-01-02 10:05:19, SYNTHETIC Fixture 0000013f [SR] Verifying 44 components
+2026-01-02 10:05:20, SYNTHETIC Fixture 00000140 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:21, SYNTHETIC Fixture 00000141 [SR] Verify complete
+2026-01-02 10:05:22, SYNTHETIC Fixture 00000142 [SR] Verifying 45 components
+2026-01-02 10:05:23, SYNTHETIC Fixture 00000143 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:24, SYNTHETIC Fixture 00000144 [SR] Verify complete
+2026-01-02 10:05:25, SYNTHETIC Fixture 00000145 [SR] Verifying 46 components
+2026-01-02 10:05:26, SYNTHETIC Fixture 00000146 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:27, SYNTHETIC Fixture 00000147 [SR] Verify complete
+2026-01-02 10:05:28, SYNTHETIC Fixture 00000148 [SR] Verifying 47 components
+2026-01-02 10:05:29, SYNTHETIC Fixture 00000149 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:30, SYNTHETIC Fixture 0000014a [SR] Verify complete
+2026-01-02 10:05:31, SYNTHETIC Fixture 0000014b [SR] Verifying 37 components
+2026-01-02 10:05:32, SYNTHETIC Fixture 0000014c [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:33, SYNTHETIC Fixture 0000014d [SR] Verify complete
+2026-01-02 10:05:34, SYNTHETIC Fixture 0000014e [SR] Verifying 38 components
+2026-01-02 10:05:35, SYNTHETIC Fixture 0000014f [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:36, SYNTHETIC Fixture 00000150 [SR] Verify complete
+2026-01-02 10:05:37, SYNTHETIC Fixture 00000151 [SR] Verifying 39 components
+2026-01-02 10:05:38, SYNTHETIC Fixture 00000152 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:39, SYNTHETIC Fixture 00000153 [SR] Verify complete
+2026-01-02 10:05:40, SYNTHETIC Fixture 00000154 [SR] Verifying 40 components
+2026-01-02 10:05:41, SYNTHETIC Fixture 00000155 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:42, SYNTHETIC Fixture 00000156 [SR] Verify complete
+2026-01-02 10:05:43, SYNTHETIC Fixture 00000157 [SR] Verifying 41 components
+2026-01-02 10:05:44, SYNTHETIC Fixture 00000158 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:45, SYNTHETIC Fixture 00000159 [SR] Verify complete
+2026-01-02 10:05:46, SYNTHETIC Fixture 0000015a [SR] Verifying 42 components
+2026-01-02 10:05:47, SYNTHETIC Fixture 0000015b [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:48, SYNTHETIC Fixture 0000015c [SR] Verify complete
+2026-01-02 10:05:49, SYNTHETIC Fixture 0000015d [SR] Verifying 43 components
+2026-01-02 10:05:50, SYNTHETIC Fixture 0000015e [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:51, SYNTHETIC Fixture 0000015f [SR] Verify complete
+2026-01-02 10:05:52, SYNTHETIC Fixture 00000160 [SR] Verifying 44 components
+2026-01-02 10:05:53, SYNTHETIC Fixture 00000161 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:54, SYNTHETIC Fixture 00000162 [SR] Verify complete
+2026-01-02 10:05:55, SYNTHETIC Fixture 00000163 [SR] Verifying 45 components
+2026-01-02 10:05:56, SYNTHETIC Fixture 00000164 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:05:57, SYNTHETIC Fixture 00000165 [SR] Verify complete
+2026-01-02 10:05:58, SYNTHETIC Fixture 00000166 [SR] Verifying 46 components
+2026-01-02 10:05:59, SYNTHETIC Fixture 00000167 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:00, SYNTHETIC Fixture 00000168 [SR] Verify complete
+2026-01-02 10:06:01, SYNTHETIC Fixture 00000169 [SR] Verifying 47 components
+2026-01-02 10:06:02, SYNTHETIC Fixture 0000016a [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:03, SYNTHETIC Fixture 0000016b [SR] Verify complete
+2026-01-02 10:06:04, SYNTHETIC Fixture 0000016c [SR] Verifying 37 components
+2026-01-02 10:06:05, SYNTHETIC Fixture 0000016d [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:06, SYNTHETIC Fixture 0000016e [SR] Verify complete
+2026-01-02 10:06:07, SYNTHETIC Fixture 0000016f [SR] Verifying 38 components
+2026-01-02 10:06:08, SYNTHETIC Fixture 00000170 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:09, SYNTHETIC Fixture 00000171 [SR] Verify complete
+2026-01-02 10:06:10, SYNTHETIC Fixture 00000172 [SR] Verifying 39 components
+2026-01-02 10:06:11, SYNTHETIC Fixture 00000173 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:12, SYNTHETIC Fixture 00000174 [SR] Verify complete
+2026-01-02 10:06:13, SYNTHETIC Fixture 00000175 [SR] Verifying 40 components
+2026-01-02 10:06:14, SYNTHETIC Fixture 00000176 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:15, SYNTHETIC Fixture 00000177 [SR] Verify complete
+2026-01-02 10:06:16, SYNTHETIC Fixture 00000178 [SR] Verifying 41 components
+2026-01-02 10:06:17, SYNTHETIC Fixture 00000179 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:18, SYNTHETIC Fixture 0000017a [SR] Verify complete
+2026-01-02 10:06:19, SYNTHETIC Fixture 0000017b [SR] Verifying 42 components
+2026-01-02 10:06:20, SYNTHETIC Fixture 0000017c [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:21, SYNTHETIC Fixture 0000017d [SR] Verify complete
+2026-01-02 10:06:22, SYNTHETIC Fixture 0000017e [SR] Verifying 43 components
+2026-01-02 10:06:23, SYNTHETIC Fixture 0000017f [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:24, SYNTHETIC Fixture 00000180 [SR] Verify complete
+2026-01-02 10:06:25, SYNTHETIC Fixture 00000181 [SR] Verifying 44 components
+2026-01-02 10:06:26, SYNTHETIC Fixture 00000182 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:27, SYNTHETIC Fixture 00000183 [SR] Verify complete
+2026-01-02 10:06:28, SYNTHETIC Fixture 00000184 [SR] Verifying 45 components
+2026-01-02 10:06:29, SYNTHETIC Fixture 00000185 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:30, SYNTHETIC Fixture 00000186 [SR] Verify complete
+2026-01-02 10:06:31, SYNTHETIC Fixture 00000187 [SR] Verifying 46 components
+2026-01-02 10:06:32, SYNTHETIC Fixture 00000188 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:33, SYNTHETIC Fixture 00000189 [SR] Verify complete
+2026-01-02 10:06:34, SYNTHETIC Fixture 0000018a [SR] Verifying 47 components
+2026-01-02 10:06:35, SYNTHETIC Fixture 0000018b [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:36, SYNTHETIC Fixture 0000018c [SR] Verify complete
+2026-01-02 10:06:37, SYNTHETIC Fixture 0000018d [SR] Verifying 37 components
+2026-01-02 10:06:38, SYNTHETIC Fixture 0000018e [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:39, SYNTHETIC Fixture 0000018f [SR] Verify complete
+2026-01-02 10:06:40, SYNTHETIC Fixture 00000190 [SR] Verifying 38 components
+2026-01-02 10:06:41, SYNTHETIC Fixture 00000191 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:42, SYNTHETIC Fixture 00000192 [SR] Verify complete
+2026-01-02 10:06:43, SYNTHETIC Fixture 00000193 [SR] Verifying 39 components
+2026-01-02 10:06:44, SYNTHETIC Fixture 00000194 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:45, SYNTHETIC Fixture 00000195 [SR] Verify complete
+2026-01-02 10:06:46, SYNTHETIC Fixture 00000196 [SR] Verifying 40 components
+2026-01-02 10:06:47, SYNTHETIC Fixture 00000197 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:48, SYNTHETIC Fixture 00000198 [SR] Verify complete
+2026-01-02 10:06:49, SYNTHETIC Fixture 00000199 [SR] Verifying 41 components
+2026-01-02 10:06:50, SYNTHETIC Fixture 0000019a [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:51, SYNTHETIC Fixture 0000019b [SR] Verify complete
+2026-01-02 10:06:52, SYNTHETIC Fixture 0000019c [SR] Verifying 42 components
+2026-01-02 10:06:53, SYNTHETIC Fixture 0000019d [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:54, SYNTHETIC Fixture 0000019e [SR] Verify complete
+2026-01-02 10:06:55, SYNTHETIC Fixture 0000019f [SR] Verifying 43 components
+2026-01-02 10:06:56, SYNTHETIC Fixture 000001a0 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:06:57, SYNTHETIC Fixture 000001a1 [SR] Verify complete
+2026-01-02 10:06:58, SYNTHETIC Fixture 000001a2 [SR] Verifying 44 components
+2026-01-02 10:06:59, SYNTHETIC Fixture 000001a3 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:00, SYNTHETIC Fixture 000001a4 [SR] Verify complete
+2026-01-02 10:07:01, SYNTHETIC Fixture 000001a5 [SR] Verifying 45 components
+2026-01-02 10:07:02, SYNTHETIC Fixture 000001a6 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:03, SYNTHETIC Fixture 000001a7 [SR] Verify complete
+2026-01-02 10:07:04, SYNTHETIC Fixture 000001a8 [SR] Verifying 46 components
+2026-01-02 10:07:05, SYNTHETIC Fixture 000001a9 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:06, SYNTHETIC Fixture 000001aa [SR] Verify complete
+2026-01-02 10:07:07, SYNTHETIC Fixture 000001ab [SR] Verifying 47 components
+2026-01-02 10:07:08, SYNTHETIC Fixture 000001ac [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:09, SYNTHETIC Fixture 000001ad [SR] Verify complete
+2026-01-02 10:07:10, SYNTHETIC Fixture 000001ae [SR] Verifying 37 components
+2026-01-02 10:07:11, SYNTHETIC Fixture 000001af [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:12, SYNTHETIC Fixture 000001b0 [SR] Verify complete
+2026-01-02 10:07:13, SYNTHETIC Fixture 000001b1 [SR] Verifying 38 components
+2026-01-02 10:07:14, SYNTHETIC Fixture 000001b2 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:15, SYNTHETIC Fixture 000001b3 [SR] Verify complete
+2026-01-02 10:07:16, SYNTHETIC Fixture 000001b4 [SR] Verifying 39 components
+2026-01-02 10:07:17, SYNTHETIC Fixture 000001b5 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:18, SYNTHETIC Fixture 000001b6 [SR] Verify complete
+2026-01-02 10:07:19, SYNTHETIC Fixture 000001b7 [SR] Verifying 40 components
+2026-01-02 10:07:20, SYNTHETIC Fixture 000001b8 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:21, SYNTHETIC Fixture 000001b9 [SR] Verify complete
+2026-01-02 10:07:22, SYNTHETIC Fixture 000001ba [SR] Verifying 41 components
+2026-01-02 10:07:23, SYNTHETIC Fixture 000001bb [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:24, SYNTHETIC Fixture 000001bc [SR] Verify complete
+2026-01-02 10:07:25, SYNTHETIC Fixture 000001bd [SR] Verifying 42 components
+2026-01-02 10:07:26, SYNTHETIC Fixture 000001be [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:27, SYNTHETIC Fixture 000001bf [SR] Verify complete
+2026-01-02 10:07:28, SYNTHETIC Fixture 000001c0 [SR] Verifying 43 components
+2026-01-02 10:07:29, SYNTHETIC Fixture 000001c1 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:30, SYNTHETIC Fixture 000001c2 [SR] Verify complete
+2026-01-02 10:07:31, SYNTHETIC Fixture 000001c3 [SR] Verifying 44 components
+2026-01-02 10:07:32, SYNTHETIC Fixture 000001c4 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:33, SYNTHETIC Fixture 000001c5 [SR] Verify complete
+2026-01-02 10:07:34, SYNTHETIC Fixture 000001c6 [SR] Verifying 45 components
+2026-01-02 10:07:35, SYNTHETIC Fixture 000001c7 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:36, SYNTHETIC Fixture 000001c8 [SR] Verify complete
+2026-01-02 10:07:37, SYNTHETIC Fixture 000001c9 [SR] Verifying 46 components
+2026-01-02 10:07:38, SYNTHETIC Fixture 000001ca [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:39, SYNTHETIC Fixture 000001cb [SR] Verify complete
+2026-01-02 10:07:40, SYNTHETIC Fixture 000001cc [SR] Verifying 47 components
+2026-01-02 10:07:41, SYNTHETIC Fixture 000001cd [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:42, SYNTHETIC Fixture 000001ce [SR] Verify complete
+2026-01-02 10:07:43, SYNTHETIC Fixture 000001cf [SR] Verifying 37 components
+2026-01-02 10:07:44, SYNTHETIC Fixture 000001d0 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:45, SYNTHETIC Fixture 000001d1 [SR] Verify complete
+2026-01-02 10:07:46, SYNTHETIC Fixture 000001d2 [SR] Verifying 38 components
+2026-01-02 10:07:47, SYNTHETIC Fixture 000001d3 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:48, SYNTHETIC Fixture 000001d4 [SR] Verify complete
+2026-01-02 10:07:49, SYNTHETIC Fixture 000001d5 [SR] Verifying 39 components
+2026-01-02 10:07:50, SYNTHETIC Fixture 000001d6 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:51, SYNTHETIC Fixture 000001d7 [SR] Verify complete
+2026-01-02 10:07:52, SYNTHETIC Fixture 000001d8 [SR] Verifying 40 components
+2026-01-02 10:07:53, SYNTHETIC Fixture 000001d9 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:54, SYNTHETIC Fixture 000001da [SR] Verify complete
+2026-01-02 10:07:55, SYNTHETIC Fixture 000001db [SR] Verifying 41 components
+2026-01-02 10:07:56, SYNTHETIC Fixture 000001dc [SR] Beginning Verify and Repair transaction
+2026-01-02 10:07:57, SYNTHETIC Fixture 000001dd [SR] Verify complete
+2026-01-02 10:07:58, SYNTHETIC Fixture 000001de [SR] Verifying 42 components
+2026-01-02 10:07:59, SYNTHETIC Fixture 000001df [SR] Beginning Verify and Repair transaction
+2026-01-02 10:08:00, SYNTHETIC Fixture 000001e0 [SR] Verify complete
+2026-01-02 10:08:01, SYNTHETIC Fixture 000001e1 [SR] Verifying 43 components
+2026-01-02 10:08:02, SYNTHETIC Fixture 000001e2 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:08:03, SYNTHETIC Fixture 000001e3 [SR] Verify complete
+2026-01-02 10:08:04, SYNTHETIC Fixture 000001e4 [SR] Repairing 1 components
+2026-01-02 10:08:05, SYNTHETIC Fixture 000001e5 [SR] Beginning Verify and Repair transaction
+2026-01-02 10:08:06, SYNTHETIC Fixture 000001e6 [SR] Repairing file C:\WuraSynthetic\component.test from store
+2026-01-02 10:08:07, SYNTHETIC Fixture 000001e7 [SR] Repair complete
+2026-01-02 10:08:08, SYNTHETIC Fixture 000001e8 [SR] Committing transaction
+2026-01-02 10:08:09, SYNTHETIC Fixture 000001e9 [SR] Verify and Repair Transaction completed. All files and registry keys listed in this transaction have been successfully repaired

@@ -1,0 +1,641 @@
+﻿{
+  "ProbeVersion": "0.1-readonly",
+  "StartedUTC": "2026-01-01T10:00:00.0000000Z",
+  "FinishedUTC": "2026-01-01T10:00:21.0000000Z",
+  "PowerShell": "5.1.26100.10068",
+  "Scope": "Default network compartment; hidden adapters included; no external connectivity tests",
+  "InventoryStatus": "COLLECTED",
+  "FailedSections": [],
+  "Sections": [
+    {
+      "Name": "OS",
+      "Status": "OK",
+      "Count": 1,
+      "Rows": [
+        {
+          "Caption": "Microsoft Windows 11 Pro",
+          "Version": "10.0.26300",
+          "BuildNumber": "26300",
+          "OSArchitecture": "64 bit"
+        }
+      ],
+      "Error": null
+    },
+    {
+      "Name": "Adapters",
+      "Status": "OK",
+      "Count": 17,
+      "Rows": [
+        {
+          "Name": "Connessione alla rete locale (LAN)* 1",
+          "InterfaceDescription": "Synthetic adapter 19",
+          "InterfaceIndex": 19,
+          "InterfaceGuid": "{b4d01419-bc7b-503d-83fa-ba37286bdd7e}",
+          "Status": "Disconnected",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 2,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 7",
+          "InterfaceDescription": "Synthetic adapter 18",
+          "InterfaceIndex": 18,
+          "InterfaceGuid": "{748d8aab-c98c-589d-82ac-5c80012aacff}",
+          "Status": "Disconnected",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 3",
+          "InterfaceDescription": "Synthetic adapter 17",
+          "InterfaceIndex": 17,
+          "InterfaceGuid": "{be63fa2a-7c3e-56c8-b2fd-152f8deed06e}",
+          "Status": "Disconnected",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione di rete Bluetooth",
+          "InterfaceDescription": "Synthetic adapter 15",
+          "InterfaceIndex": 15,
+          "InterfaceGuid": "{96b2691b-8be3-50c6-b9b8-6ceeb88a1777}",
+          "Status": "Disconnected",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 2,
+          "LinkSpeed": "3 Mbps"
+        },
+        {
+          "Name": "Wi-Fi",
+          "InterfaceDescription": "Synthetic adapter 14",
+          "InterfaceIndex": 14,
+          "InterfaceGuid": "{418c9c75-0719-589a-9517-ea02fd76e3bf}",
+          "Status": "Up",
+          "HardwareInterface": true,
+          "Virtual": false,
+          "MediaConnectionState": 1,
+          "LinkSpeed": "300 Mbps"
+        },
+        {
+          "Name": "Teredo Tunneling Pseudo-Interface",
+          "InterfaceDescription": "Synthetic adapter 13",
+          "InterfaceIndex": 13,
+          "InterfaceGuid": "{f5e50c2a-677b-59ce-9ca5-a893e7a27239}",
+          "Status": "Not Present",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Ethernet (debugger del kernel)",
+          "InterfaceDescription": "Synthetic adapter 12",
+          "InterfaceIndex": 12,
+          "InterfaceGuid": "{93b6bbdf-4fc8-51a7-a8b1-bfc3549e9140}",
+          "Status": "Not Present",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 10",
+          "InterfaceDescription": "Synthetic adapter 11",
+          "InterfaceIndex": 11,
+          "InterfaceGuid": "{d2263379-e69c-5431-baa3-2f09cc38b811}",
+          "Status": "Up",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 1,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Ethernet",
+          "InterfaceDescription": "Synthetic adapter 10",
+          "InterfaceIndex": 10,
+          "InterfaceGuid": "{d14ce774-5fe9-562f-8d6b-f10d96bd056a}",
+          "Status": "Disconnected",
+          "HardwareInterface": true,
+          "Virtual": false,
+          "MediaConnectionState": 2,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 5",
+          "InterfaceDescription": "Synthetic adapter 9",
+          "InterfaceIndex": 9,
+          "InterfaceGuid": "{582b276c-07e6-5b1f-b94a-64d897ccb727}",
+          "Status": "Disconnected",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Microsoft IP-HTTPS Platform Interface",
+          "InterfaceDescription": "Synthetic adapter 8",
+          "InterfaceIndex": 8,
+          "InterfaceGuid": "{97d77b1c-c05a-599a-b98f-bf5e723ca510}",
+          "Status": "Not Present",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 2",
+          "InterfaceDescription": "Synthetic adapter 7",
+          "InterfaceIndex": 7,
+          "InterfaceGuid": "{f2e97864-9366-5bf4-a09e-fac8ec261d85}",
+          "Status": "Disconnected",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 2,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 6",
+          "InterfaceDescription": "Synthetic adapter 6",
+          "InterfaceIndex": 6,
+          "InterfaceGuid": "{53f07fef-9131-58ba-86ed-cc7fcb5e206e}",
+          "Status": "Disconnected",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 8",
+          "InterfaceDescription": "Synthetic adapter 5",
+          "InterfaceIndex": 5,
+          "InterfaceGuid": "{11f7474c-5477-5282-b25b-de23f04deea9}",
+          "Status": "Up",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 1,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 4",
+          "InterfaceDescription": "Synthetic adapter 4",
+          "InterfaceIndex": 4,
+          "InterfaceGuid": "{361ca473-8578-5b34-8a98-371cab916827}",
+          "Status": "Disconnected",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "6to4 Adapter",
+          "InterfaceDescription": "Synthetic adapter 3",
+          "InterfaceIndex": 3,
+          "InterfaceGuid": "{8784fcf9-a166-5c8e-a3a8-c4c61616c50f}",
+          "Status": "Not Present",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 0,
+          "LinkSpeed": "0 bps"
+        },
+        {
+          "Name": "Connessione alla rete locale (LAN)* 9",
+          "InterfaceDescription": "Synthetic adapter 2",
+          "InterfaceIndex": 2,
+          "InterfaceGuid": "{0039bd3e-0aef-5f5a-b5fb-7c08dbb66934}",
+          "Status": "Up",
+          "HardwareInterface": false,
+          "Virtual": true,
+          "MediaConnectionState": 1,
+          "LinkSpeed": "0 bps"
+        }
+      ],
+      "Error": null
+    },
+    {
+      "Name": "IPv4Interfaces",
+      "Status": "OK",
+      "Count": 6,
+      "Rows": [
+        {
+          "InterfaceIndex": 7,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 2",
+          "Dhcp": 1,
+          "ConnectionState": 0,
+          "InterfaceMetric": 25,
+          "AutomaticMetric": 1,
+          "NlMtu": 1500
+        },
+        {
+          "InterfaceIndex": 15,
+          "InterfaceAlias": "Connessione di rete Bluetooth",
+          "Dhcp": 1,
+          "ConnectionState": 0,
+          "InterfaceMetric": 65,
+          "AutomaticMetric": 1,
+          "NlMtu": 1500
+        },
+        {
+          "InterfaceIndex": 19,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 1",
+          "Dhcp": 1,
+          "ConnectionState": 0,
+          "InterfaceMetric": 25,
+          "AutomaticMetric": 1,
+          "NlMtu": 1500
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "Dhcp": 1,
+          "ConnectionState": 1,
+          "InterfaceMetric": 40,
+          "AutomaticMetric": 1,
+          "NlMtu": 1500
+        },
+        {
+          "InterfaceIndex": 10,
+          "InterfaceAlias": "Ethernet",
+          "Dhcp": 1,
+          "ConnectionState": 0,
+          "InterfaceMetric": 5,
+          "AutomaticMetric": 1,
+          "NlMtu": 1500
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "Dhcp": 0,
+          "ConnectionState": 1,
+          "InterfaceMetric": 75,
+          "AutomaticMetric": 1,
+          "NlMtu": 4294967295
+        }
+      ],
+      "Error": null
+    },
+    {
+      "Name": "IPv4Addresses",
+      "Status": "OK",
+      "Count": 6,
+      "Rows": [
+        {
+          "InterfaceIndex": 7,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 2",
+          "IPAddress": "169.254.208.195",
+          "PrefixLength": 16,
+          "AddressState": 1,
+          "PrefixOrigin": 2,
+          "SuffixOrigin": 4,
+          "SkipAsSource": false
+        },
+        {
+          "InterfaceIndex": 15,
+          "InterfaceAlias": "Connessione di rete Bluetooth",
+          "IPAddress": "169.254.226.48",
+          "PrefixLength": 16,
+          "AddressState": 1,
+          "PrefixOrigin": 2,
+          "SuffixOrigin": 4,
+          "SkipAsSource": false
+        },
+        {
+          "InterfaceIndex": 19,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 1",
+          "IPAddress": "169.254.198.184",
+          "PrefixLength": 16,
+          "AddressState": 1,
+          "PrefixOrigin": 2,
+          "SuffixOrigin": 4,
+          "SkipAsSource": false
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "IPAddress": "192.0.2.3",
+          "PrefixLength": 24,
+          "AddressState": 4,
+          "PrefixOrigin": 3,
+          "SuffixOrigin": 3,
+          "SkipAsSource": false
+        },
+        {
+          "InterfaceIndex": 10,
+          "InterfaceAlias": "Ethernet",
+          "IPAddress": "169.254.183.221",
+          "PrefixLength": 16,
+          "AddressState": 1,
+          "PrefixOrigin": 2,
+          "SuffixOrigin": 4,
+          "SkipAsSource": false
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "IPAddress": "127.0.0.1",
+          "PrefixLength": 8,
+          "AddressState": 4,
+          "PrefixOrigin": 2,
+          "SuffixOrigin": 2,
+          "SkipAsSource": false
+        }
+      ],
+      "Error": null
+    },
+    {
+      "Name": "IPv4Routes",
+      "Status": "OK",
+      "Count": 19,
+      "Rows": [
+        {
+          "InterfaceIndex": 7,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 2",
+          "DestinationPrefix": "255.255.255.255/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 25,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 19,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 1",
+          "DestinationPrefix": "255.255.255.255/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 25,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "DestinationPrefix": "255.255.255.255/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 40,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 15,
+          "InterfaceAlias": "Connessione di rete Bluetooth",
+          "DestinationPrefix": "255.255.255.255/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 65,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 10,
+          "InterfaceAlias": "Ethernet",
+          "DestinationPrefix": "255.255.255.255/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 5,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "DestinationPrefix": "255.255.255.255/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 75,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 7,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 2",
+          "DestinationPrefix": "224.0.0.0/4",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 25,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 19,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 1",
+          "DestinationPrefix": "224.0.0.0/4",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 25,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "DestinationPrefix": "224.0.0.0/4",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 40,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 15,
+          "InterfaceAlias": "Connessione di rete Bluetooth",
+          "DestinationPrefix": "224.0.0.0/4",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 65,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 10,
+          "InterfaceAlias": "Ethernet",
+          "DestinationPrefix": "224.0.0.0/4",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 5,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "DestinationPrefix": "224.0.0.0/4",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 75,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "DestinationPrefix": "192.0.2.255/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 40,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "DestinationPrefix": "192.0.2.3/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 40,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "DestinationPrefix": "192.0.2.0/24",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 40,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "DestinationPrefix": "127.255.255.255/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 75,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "DestinationPrefix": "127.0.0.1/32",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 75,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "DestinationPrefix": "127.0.0.0/8",
+          "NextHop": "0.0.0.0",
+          "RouteMetric": 256,
+          "InterfaceMetric": 75,
+          "State": 0,
+          "Protocol": 2
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "DestinationPrefix": "0.0.0.0/0",
+          "NextHop": "192.0.2.1",
+          "RouteMetric": 0,
+          "InterfaceMetric": 40,
+          "State": 0,
+          "Protocol": 3
+        }
+      ],
+      "Error": null
+    },
+    {
+      "Name": "IPv4DNS",
+      "Status": "OK",
+      "Count": 6,
+      "Rows": [
+        {
+          "InterfaceIndex": 10,
+          "InterfaceAlias": "Ethernet",
+          "ServerAddresses": []
+        },
+        {
+          "InterfaceIndex": 19,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 1",
+          "ServerAddresses": []
+        },
+        {
+          "InterfaceIndex": 7,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 2",
+          "ServerAddresses": []
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "ServerAddresses": [
+            "192.0.2.1"
+          ]
+        },
+        {
+          "InterfaceIndex": 15,
+          "InterfaceAlias": "Connessione di rete Bluetooth",
+          "ServerAddresses": []
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "ServerAddresses": []
+        }
+      ],
+      "Error": null
+    },
+    {
+      "Name": "IPv6Interfaces",
+      "Status": "OK",
+      "Count": 6,
+      "Rows": [
+        {
+          "InterfaceIndex": 7,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 2",
+          "ConnectionState": 0,
+          "InterfaceMetric": 25
+        },
+        {
+          "InterfaceIndex": 15,
+          "InterfaceAlias": "Connessione di rete Bluetooth",
+          "ConnectionState": 0,
+          "InterfaceMetric": 65
+        },
+        {
+          "InterfaceIndex": 19,
+          "InterfaceAlias": "Connessione alla rete locale (LAN)* 1",
+          "ConnectionState": 0,
+          "InterfaceMetric": 25
+        },
+        {
+          "InterfaceIndex": 14,
+          "InterfaceAlias": "Wi-Fi",
+          "ConnectionState": 1,
+          "InterfaceMetric": 40
+        },
+        {
+          "InterfaceIndex": 10,
+          "InterfaceAlias": "Ethernet",
+          "ConnectionState": 0,
+          "InterfaceMetric": 5
+        },
+        {
+          "InterfaceIndex": 1,
+          "InterfaceAlias": "Loopback Pseudo-Interface 1",
+          "ConnectionState": 1,
+          "InterfaceMetric": 75
+        }
+      ],
+      "Error": null
+    },
+    {
+      "Name": "IPv6DefaultRoutes",
+      "Status": "OK",
+      "Count": 0,
+      "Rows": [],
+      "Error": null
+    }
+  ],
+  "RepairAuthorized": false,
+  "MutationCommands": 0
+}
