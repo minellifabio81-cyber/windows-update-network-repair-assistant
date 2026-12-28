@@ -79,6 +79,28 @@ function Simulate {
  Log ('Simulazioni: '+(7-$failed)+'/7; nessuna modifica.')
  if($failed){return 3};return 0
 }
+function Show-WindowsNetworkResetGuide {
+ Log '=== RIPRISTINO DELLA RETE GUIDATO ==='
+ Log 'Usalo come ultima risorsa per un problema di rete persistente.'
+ Log 'Il ripristino di Windows reinstalla gli adattatori con le impostazioni predefinite e richiede un riavvio.'
+ Log 'Prima di confermare in Windows, salva le impostazioni IP e DNS personalizzate. VPN e switch virtuali potrebbero richiedere una nuova configurazione.'
+ Log 'Windows 10: Impostazioni > Rete e Internet > Stato > Ripristino della rete.'
+ Log 'Windows 11: Impostazioni > Rete e Internet > Impostazioni di rete avanzate > Ripristino della rete.'
+ Log 'NRA può aprire Impostazioni. La conferma del ripristino avviene in Windows.'
+ $answer=[string](Read-Host 'Aprire le impostazioni di rete di Windows? [S/N]')
+ if($answer.Trim() -ine 'S'){
+  Log '[GUIDA_RETE] ANNULLATO. Impostazioni non aperte. Comandi di modifica: 0.'
+  return 0
+ }
+ try {
+  Start-Process -FilePath 'ms-settings:network-status' -ErrorAction Stop
+ } catch {
+  Log '[GUIDA_RETE] APERTURA_FALLITA. Segui il percorso manuale indicato sopra.'
+  return 2
+ }
+ Log '[GUIDA_RETE] APERTURA_RICHIESTA. Comandi di modifica: 0.'
+ return 0
+}
 try{
  Import-Module (Join-Path $PSScriptRoot '../Integration/PackageIntegrity.psm1') -Force -ErrorAction Stop
  $integrity=Confirm-PackageIntegrity -Root (Split-Path $PSScriptRoot -Parent)
@@ -97,7 +119,7 @@ try{
  elseif($Mode -eq 'Simulation'){$rc=Simulate}
  else{
   while($true){
-   Log '';Log '[1] Diagnostica reale e decisione conservativa';Log '[2] Simulazione dei sette scenari';Log '[3] Test caratteri';Log '[4] Perché le riparazioni sono bloccate';Log '[5] Esporta fotografia JSON della rete';Log '[6] Acquisisci profilo configurazione e verifica candidato DHCP';Log '[7] Stato delle riparazioni';Log '[0] Esci'
+   Log '';Log '[1] Diagnostica reale e decisione conservativa';Log '[2] Simulazione dei sette scenari';Log '[3] Test caratteri';Log '[4] Perché le riparazioni sono bloccate';Log '[5] Esporta fotografia JSON della rete';Log '[6] Acquisisci profilo configurazione e verifica candidato DHCP';Log '[7] Stato delle riparazioni';Log '[8] Ripristino della rete guidato';Log '[0] Esci'
    $choice=Read-Host 'Scelta'
    if($null -eq $choice -or $choice -ceq '0'){break}
    switch -CaseSensitive ($choice){
@@ -113,6 +135,7 @@ try{
      $x=$LASTEXITCODE;Log ('Collector configurazione RC='+$x);if($x -ne 0 -and $rc -lt 2){$rc=2}
     }
     '7' {Log 'DNS e DHCP: sola osservazione; esecuzione privilegiata bloccata in dev33.';Log 'Winsock e TCP/IP: acquisizioni native di sola lettura tramite Tests/Run-WindowsReadOnlyChecks.ps1. Reset non autorizzati.';Log 'Questo menu non contiene azioni mutative e non autorizza riparazioni.'}
+    '8' {$x=Show-WindowsNetworkResetGuide;if($x -gt $rc){$rc=$x}}
     default {Log 'Scelta non valida. Nessun intervento.'}
    }
   }

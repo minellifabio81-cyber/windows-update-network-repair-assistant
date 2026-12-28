@@ -20,7 +20,7 @@ $writer = [IO.StreamWriter]::new($stream,$enc)
 $writer.AutoFlush = $true
 function Log([string]$message) { $writer.WriteLine($message); Write-Host $message }
 $expected = @{
-    'WURA_Standalone_RC15.bat' = '45ee07596517314e41e382da8d7306db453606ce82ab095fa3b07a9e9ae0cc51'
+    'WURA_Standalone_RC15.bat' = '6aff84e9c40b77b53bad7f64ca70b20ef732b3f7796a4640682b582d052a97a3'
     'Collaudo_fixture_Windows_RC15.ps1' = 'bcc100bd10ce0bfad1609a48dadaa1777a1167b0293b62556d6d62735797d08f'
     'Collaudo_guardie_RC15_dev2_1.ps1' = 'e497161c95ccd350e48230a849f231e1e631df5b209770a1455c9285aa33bec6'
     'Collaudo_parser_SFC_RC15.ps1' = 'f820898e65a123327a5cef22a9633fb77f4e5b21cc17457931527d637fa27d3f'

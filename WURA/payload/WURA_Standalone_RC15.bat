@@ -5,6 +5,8 @@ set "WURA_TEST_ALL=NO"
 set "WURA_TEST_PROTECTED=NO"
 set "WURA_TEST_SCM=NO"
 set "WURA_PREFLIGHT_ONLY=NO"
+set "WURA_OBSERVE_UAC_EXIT=NO"
+if /I "%~1"=="--observe-uac-exit" set "WURA_OBSERVE_UAC_EXIT=YES"
 if /I "%~1"=="--preflight-only" set "WURA_PREFLIGHT_ONLY=YES"
 if /I "%~1"=="--test-scm" set "WURA_TEST_SCM=YES"
 if /I "%~1"=="--test-protected" set "WURA_TEST_PROTECTED=YES"
@@ -73,7 +75,7 @@ if /I "!WURA_TEST_PROTECTED!"=="YES" exit /b 2
 if /I "!WURA_TEST_SCM!"=="YES" exit /b 2
 echo Richiesta privilegi di Amministratore...
 if not exist "%PS%" goto :WURA_UAC_FAILED
-"%PS%" -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop';function Get-WuraUacResult([Exception]$Failure){for($i=0;$null -ne $Failure -and $i -lt 16;$i++) {if($Failure -is [ComponentModel.Win32Exception] -and $Failure.NativeErrorCode -eq 1223){return 1223};if($Failure.HResult -eq -2147023673){return 1223};$Failure=$Failure.InnerException};return 1};try{$env:PSModulePath=Join-Path $PSHOME 'Modules';$sys=[Environment]::GetFolderPath('System');$q=[char]34;$launchArgs='/d /v:off /s /c '+$q+$q+$env:SELF+$q+$q;Start-Process -FilePath (Join-Path $sys 'cmd.exe') -ArgumentList $launchArgs -WorkingDirectory $sys -Verb RunAs -ErrorAction Stop;exit 0}catch{$failure=$_.Exception;$rc=Get-WuraUacResult $failure;for($i=0;$null -ne $failure -and $i -lt 16;$i++){$native='NA';if($failure -is [ComponentModel.Win32Exception]){$native=[string]$failure.NativeErrorCode};Write-Host ('[UAC_NATIVE_ERROR] Type='+$failure.GetType().FullName+' HResult='+$failure.HResult+' NativeErrorCode='+$native);$failure=$failure.InnerException};exit $rc}"
+"%PS%" -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop';function Get-WuraUacResult([Exception]$Failure){for($i=0;$null -ne $Failure -and $i -lt 16;$i++) {if($Failure -is [ComponentModel.Win32Exception] -and $Failure.NativeErrorCode -eq 1223){return 1223};if($Failure.HResult -eq -2147023673){return 1223};$Failure=$Failure.InnerException};return 1};try{$env:PSModulePath=Join-Path $PSHOME 'Modules';$sys=[Environment]::GetFolderPath('System');$q=[char]34;$launchArgs='/d /v:off /s /c '+$q+$q+$env:SELF+$q+$q;$si=[Diagnostics.ProcessStartInfo]::new();$si.FileName=Join-Path $sys 'cmd.exe';$si.Arguments=$launchArgs;$si.WorkingDirectory=$sys;$si.UseShellExecute=$true;$si.Verb='runas';$child=[Diagnostics.Process]::Start($si);if($null -eq $child){throw 'No elevated process returned'}}catch{$failure=$_.Exception;$rc=Get-WuraUacResult $failure;for($i=0;$null -ne $failure -and $i -lt 16;$i++){$native='NA';if($failure -is [ComponentModel.Win32Exception]){$native=[string]$failure.NativeErrorCode};Write-Host ('[UAC_NATIVE_ERROR] Type='+$failure.GetType().FullName+' HResult='+$failure.HResult+' NativeErrorCode='+$native);$failure=$failure.InnerException};exit $rc};try{if($env:WURA_OBSERVE_UAC_EXIT -ceq 'YES'){$child.WaitForExit();$childRc=$child.ExitCode;Write-Host ('[UAC_CHILD_EXIT] ExitCode='+$childRc);if($childRc -ne 0){exit 1}}}catch{Write-Host '[UAC_CHILD_EXIT] UNAVAILABLE';exit 1}finally{$child.Dispose()};exit 0"
 set "WURA_UAC_RC=!ERRORLEVEL!"
 if "!WURA_UAC_RC!"=="1223" goto :WURA_UAC_CANCELLED
 if not "!WURA_UAC_RC!"=="0" goto :WURA_UAC_FAILED

@@ -7,9 +7,9 @@ if($principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)){
 $env:PSModulePath=Join-Path $PSHOME 'Modules'
 $root=Split-Path $PSScriptRoot -Parent;$bat=Join-Path $root 'payload\WURA_Standalone_RC15.bat'
 if($bat -cnotmatch '^[A-Za-z]:\\[^:]*$' -or $bat -match '[\x00-\x1f\x25\x21&|<>^\x22()]'){throw 'Use a simple local folder such as C:\WURA-Lab\dev6'}
-$expected='45ee07596517314e41e382da8d7306db453606ce82ab095fa3b07a9e9ae0cc51'
+$expected='6aff84e9c40b77b53bad7f64ca70b20ef732b3f7796a4640682b582d052a97a3'
 $hash=(Get-FileHash -LiteralPath $bat -Algorithm SHA256).Hash.ToLowerInvariant();if($hash -cne $expected){throw 'Unexpected BAT hash'}
-$bridge=Join-Path $PSScriptRoot 'Wura-CmdBridge.cmd';$bridgeExpected='fc6034cb9dfe9a9542fbc34284cef0c16c8d8a85990aa617caae0ffc71da8608';if((Get-FileHash -LiteralPath $bridge -Algorithm SHA256).Hash.ToLowerInvariant() -cne $bridgeExpected){throw 'Unexpected CMD bridge hash'}
+$bridge=Join-Path $PSScriptRoot 'Wura-CmdBridge.cmd';$bridgeExpected='bfcfe9fa43775e942d92dc510250f91304acfc9f471e510a7bee57b9424fceca';if((Get-FileHash -LiteralPath $bridge -Algorithm SHA256).Hash.ToLowerInvariant() -cne $bridgeExpected){throw 'Unexpected CMD bridge hash'}
 $system=[Environment]::GetFolderPath('System');$exe=Join-Path $system 'cmd.exe';$q=[char]34
 $si=[Diagnostics.ProcessStartInfo]::new();$si.FileName=$exe;$si.Arguments='/d /v:off /s /c '+$q+$q+$bridge+$q+' --preflight-only'+$q;$si.WorkingDirectory=$system;$si.UseShellExecute=$false;$si.CreateNoWindow=$true;$si.RedirectStandardOutput=$true;$si.RedirectStandardError=$true;$si.RedirectStandardInput=$true
 $p=[Diagnostics.Process]::new();$p.StartInfo=$si;$rc=-1;$stdout='';$stderr='';$verdict='READ_ONLY_PREFLIGHT_UNVERIFIED'
