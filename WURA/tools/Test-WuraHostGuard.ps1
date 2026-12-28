@@ -5,6 +5,12 @@ $s=[IO.File]::ReadAllText($Bat,[Text.Encoding]::ASCII)
 $m=[regex]::Matches($s,'(?m)-Command "([^"\r\n]*)"(?:[ >\r]|$)') | Where-Object {$_.Groups[1].Value -match 'function Test-WuraHost\('}
 if(@($m).Count -ne 1){throw 'Missing unique host command'}
 $code=$m.Groups[1].Value
+$uacCall = '$child=[Diagnostics.Process]::Start($si)'
+$uacOffset = $s.IndexOf($uacCall, [StringComparison]::Ordinal)
+$uacStart = $s.IndexOf("`r`n:WURA_UAC_REQUEST`r`n", [StringComparison]::Ordinal)
+$uacEnd = $s.IndexOf('set "WURA_UAC_RC=', [StringComparison]::Ordinal)
+if ($uacStart -lt 0 -or $uacEnd -le $uacStart) { throw 'Missing UAC request block' }
+$uacBlock = $s.Substring($uacStart, $uacEnd - $uacStart)
 $t=$null;$e=$null;$ast=[System.Management.Automation.Language.Parser]::ParseInput($code,[ref]$t,[ref]$e)
 if($e.Count){throw ($e|Out-String)}
 foreach($name in 'Test-WuraHost','Test-WuraPathText'){
@@ -47,8 +53,21 @@ foreach($v in @('\\server\share\WURA.bat','C:WURA.bat','WURA.bat','C:\temp\WURA.
 Check 'PATH_ADS' {Reject {Test-WuraPathText 'C:\normal.bat:alternate.bat'}}
 Check 'PATH_CONTROL' {Reject {Test-WuraPathText ("C:\test"+[char]9+'x\WURA.bat')}}
 Check 'PREFLIGHT_ONLY_BEFORE_UAC' {if($s.IndexOf('READ_ONLY_PREFLIGHT_PASS') -lt 0 -or $s.IndexOf('READ_ONLY_PREFLIGHT_PASS') -ge $s.IndexOf('fltmc.exe')){throw 'Preflight-only dispatch ordering'}}
-Check 'PREFLIGHT_BEFORE_ELEVATION' {if($s.IndexOf('function Test-WuraHost(') -ge $s.IndexOf('Start-Process -FilePath (Join-Path $sys')){throw 'Wrong ordering'}}
+Check 'PREFLIGHT_BEFORE_ELEVATION' {if($uacOffset -lt $uacStart -or $uacOffset -ge $uacEnd -or $m.Index -ge $uacOffset){throw 'Wrong ordering'}}
 Check 'PREFLIGHT_BEFORE_WORKSPACE' {if($s.IndexOf('function Test-WuraHost(') -ge $s.IndexOf('call :InitSecureWorkspace')){throw 'Wrong ordering'}}
 Check 'NO_UNKNOWN_FAMILY_FALLBACK' {if($s -notmatch 'set "WINFAMILY=!WURA_HOST_FAMILY!"' -or $s -match 'set "WINFAMILY=Windows 10"'){throw 'Family fallback'}}
-Check 'EXPLICIT_SYSTEM_CMD' {if($s -notmatch [regex]::Escape("Start-Process -FilePath (Join-Path `$sys 'cmd.exe')") -or $s -notmatch [regex]::Escape('/d /v:off /s /c ')){throw 'CMD safety flags absent'}}
+Check 'EXPLICIT_SYSTEM_CMD' {
+    $expected = @(
+        'GetFolderPath(''System'')'
+        '$si.FileName=Join-Path $sys ''cmd.exe'''
+        '$launchArgs=''/d /v:off /s /c '''
+        '$si.Arguments=$launchArgs'
+        '$si.UseShellExecute=$true'
+        '$si.Verb=''runas'''
+        $uacCall
+    )
+    foreach ($fragment in $expected) {
+        if (!$uacBlock.Contains($fragment)) { throw "UAC launch contract missing: $fragment" }
+    }
+}
 Write-Output "TOTAL=$script:pass PASS=$script:pass FAIL=0"
