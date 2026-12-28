@@ -17,9 +17,13 @@
 | Windows 10 VMware, build 19045 | WURA avvio e UAC nativi e prova protetta RC73 7/7. Reset avanzato e rollback documentati nella baseline con motore invariato. |
 | Entrambi | NRA diagnostica e ripristino guidato verificati, con conferma dell’apertura delle Impostazioni e controllo dopo il riavvio. |
 
+## Verifiche di distribuzione
+
+Sul commit GitHub 04f33298cb8cbb333746b6a174d244b57dfb663a sono passati Ubuntu e Windows nel run 52396251421. L’archivio sorgente privato associato al commit ha SHA-256 96c482418dc89eeb53f070b816865634adc445bc6b22bdb6a958faa4114e3fa4. I 137 file estratti corrispondono all’albero locale. Verificati CRC dello ZIP, copertura e hash del manifest, CRLF dei launcher e integrità dei payload.
+
 ## Prove aperte
 
 - Riparazione nativa WURA RestoreHealth con Component Store inizialmente REPAIRABLE e successiva conferma HEALTHY in ambiente isolato.
 - Provenienza della distribuzione privilegiata e verifica dei diritti di redistribuzione.
-- GitHub Actions sul nuovo commit e verifica dell’asset definitivo. I manifest attestano la coerenza del contenuto.
+- Distinta del pacchetto di distribuzione, GitHub Actions sul commit destinato al rilascio e verifica dell’asset definitivo. I manifest attestano la coerenza del contenuto.
 - Il reset Winsock opzionale di WURA su Windows 11 ha riportato successo e connettività dopo il riavvio. L’equivalenza completa del catalogo rimane una verifica distinta.

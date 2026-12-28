@@ -1,6 +1,6 @@
 # Windows Update Repair Assistant (WURA)
 
-**0.3.11 RC15.2-dev6 — ReportFix, engineering preview (2026-12-22)**
+**0.3.11 RC15.2-dev6 ReportFix — candidato ricostruito**
 
 Assistente conservativo per diagnostica e riparazione Windows Update. Il motore WURA e i payload incorporati sono conservati. La nuova guardia verifica host e percorso prima e dopo l'elevazione: Windows client AMD64, Windows PowerShell 5.1 x64, Windows 10 build 19041–19045 o Windows 11 build 22000–99999. Questi intervalli sono una politica di ammissione, non una certificazione di compatibilità universale. Il preflight rifiuta host non verificabili, CMD WOW64, UNC, unità non fisse, reparse point, ADS e metacaratteri nel percorso.
 
@@ -10,9 +10,9 @@ Estrarre l'intero pacchetto in un percorso locale fidato, ad esempio `C:\WURA-NR
 
 ## Motore di riparazione (sperimentale)
 
-`payload/WURA_Standalone_RC15.bat` è il launcher originale dev6. Le funzioni possono modificare cache, servizi e altri componenti Windows. Usarlo soltanto in VM sacrificabili con snapshot e backup verificato, dopo aver verificato provenienza e hash. Nessuna esecuzione concorrente con NRA. Non usare il bridge CMD direttamente. Non avviare i certificatori di laboratorio su un sistema operativo di uso quotidiano.
+`payload/WURA_Standalone_RC15.bat` è il launcher operativo verificato nei collaudi UAC e RC73. Le funzioni possono modificare cache, servizi e altri componenti Windows. Usarlo soltanto in VM sacrificabili con snapshot e backup verificato, dopo aver verificato provenienza e hash. Nessuna esecuzione concorrente con NRA. Non usare il bridge CMD direttamente. Non avviare i certificatori di laboratorio su un sistema operativo di uso quotidiano.
 
-**Limite noto UAC:** il rifiuto dell'elevazione è stato osservato senza comparsa del menu, ma Windows PowerShell 5.1 ha restituito RC1 (eccezione generica) invece del previsto RC1223. La prova di accettazione UAC dev6 non è stata eseguita. La correzione ReportFix riguarda soltanto la serializzazione del rapporto di preflight; non risolve questo limite. Non forzare il ramo di avvio manuale per aggirare un blocco. L'assenza di una firma e di staging autenticato limita le garanzie dell'elevazione.
+Il candidato ha restituito RC1223 al rifiuto UAC e RC0 dopo accettazione e uscita dal menu, su entrambe le build collaudate. La prova protetta ha restituito RC73. Il ramo RestoreHealth con danno confermato resta da provare nativamente. Usare il launcher soltanto da una posizione locale fidata: la distribuzione non include firma dell’autore o staging privilegiato autenticato.
 
 ## Sviluppo
 
