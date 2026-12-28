@@ -4,4 +4,4 @@ La licenza scelta è MIT. Il candidato offre diagnostica e ripristino guidato. I
 
 Gli esecutori automatici DNS, DHCP, Winsock e TCP/IP sono disabilitati. Gli esiti storici dei prototipi e i limiti dell’inventario Winsock sono documentati nello [stato della certificazione](../RELEASE_STATUS.md).
 
-La verifica dei diritti e dell’asset definitivo resta aperta.
+Il titolare ha confermato i diritti di redistribuzione sotto MIT.

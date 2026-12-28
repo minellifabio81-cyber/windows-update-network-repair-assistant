@@ -1,6 +1,6 @@
 # Security and privacy / Sicurezza e privacy
 
-Engineering preview, unsigned. Do not treat package checksums as publisher authentication. Obtain the ZIP and its external SHA-256 through a trusted channel. Run only known, verified bytes from a local trusted directory without untrusted writers. The WURA elevated launch is not a signed, authenticated staging boundary; do not run it on a machine where the source or its ancestors can be modified by untrusted users. Use a disposable VM and a verified snapshot for any privileged repair or lab experiment.
+Unsigned distribution. Do not treat package checksums as publisher authentication. Obtain the ZIP and its external SHA-256 through a trusted channel. Run only known, verified bytes from a local trusted directory without untrusted writers. The WURA elevated launch is not a signed, authenticated staging boundary; do not run it on a machine where the source or its ancestors can be modified by untrusted users. Use a disposable VM and a verified snapshot for any privileged repair or lab experiment.
 
 Do not bypass UAC, antivirus, firewall, journal locks, failed integrity checks, OS/architecture checks or repair gates. Do not alter Windows ACLs to force TCP/IP resets. A restore point is not a full backup. WURA and NRA must not run concurrently. NRA provides diagnostics and guided access to the Windows network reset settings. Automatic repair commands remain disabled.
 

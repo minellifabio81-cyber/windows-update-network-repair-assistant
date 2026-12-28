@@ -1,6 +1,6 @@
-# Candidato WURA e NRA ricostruito
+# Certificazione WURA e NRA
 
-**NO-GO per il rilascio stabile.** Il ramo è stato ricostruito dai pacchetti conservati dopo la perdita del checkout. I commit storici 45bca2e e 7f38644 sono riferimenti documentali.
+**PASS tecnico nel perimetro concordato.** Il ramo è stato ricostruito dai pacchetti conservati dopo la perdita del checkout. I commit storici 45bca2e e 7f38644 sono riferimenti documentali. La decisione riguarda le build e le funzioni indicate qui sotto.
 
 ## Provenienza
 
@@ -21,9 +21,10 @@
 
 Sul commit GitHub 04f33298cb8cbb333746b6a174d244b57dfb663a sono passati Ubuntu e Windows nel run 52396251421. L’archivio sorgente privato associato al commit ha SHA-256 96c482418dc89eeb53f070b816865634adc445bc6b22bdb6a958faa4114e3fa4. I 137 file estratti corrispondono all’albero locale. Verificati CRC dello ZIP, copertura e hash del manifest, CRLF dei launcher e integrità dei payload.
 
-## Prove aperte
+Il run 52397583476 sul commit e36ddce74502c3955287d75ee1e572bab58aa27c ha superato i job Ubuntu, Windows e confezionamento. I 20 scenari RestoreHealth e DISM/SFC sono simulazioni su CMD Windows. Lo ZIP prodotto dalla CI è stato scaricato, estratto e verificato separatamente. Una copia alterata del BAT è stata rifiutata in un test di confezionamento. Le modifiche successive a quel run riguardano la documentazione e il suo manifest.
 
-- RestoreHealth è limitato alla simulazione per scelta del titolare. La CI Windows esegue le fixture esistenti del flusso su CMD con DISM e SFC sostituiti da risposte sintetiche. Il danno reale e la riparazione nativa non sono nel perimetro di certificazione di questo candidato.
-- Provenienza della distribuzione privilegiata e verifica dei diritti di redistribuzione.
-- Distinta del pacchetto di distribuzione, GitHub Actions sul commit destinato al rilascio e verifica dell’asset definitivo. I manifest attestano la coerenza del contenuto.
-- Il reset Winsock opzionale di WURA su Windows 11 ha riportato successo e connettività dopo il riavvio. L’equivalenza completa del catalogo rimane una verifica distinta.
+## Perimetro della pubblicazione
+
+- Il ripristino effettivo di un Component Store danneggiato è fuori dal perimetro certificato.
+- Il reset Winsock opzionale di WURA ha restituito successo su Windows 11, con connettività verificata dopo il riavvio. L’equivalenza completa del catalogo rimane fuori dal collaudo.
+- Il titolare ha confermato i diritti di redistribuzione sotto MIT. L’archivio è riconducibile alla CI GitHub tramite commit, run e digest. Il pacchetto rimane privo di firma dell’autore e WURA va avviato da una directory locale fidata.
