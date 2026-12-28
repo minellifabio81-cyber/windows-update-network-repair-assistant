@@ -32,9 +32,11 @@ jobs:
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
-          Get-ChildItem -LiteralPath ./NRA -Recurse -File -Include *.ps1,*.psm1 | ForEach-Object {
+          $sources = @(Get-ChildItem -LiteralPath ./NRA -Recurse -File | Where-Object { $_.Extension -in '.ps1', '.psm1' })
+          if ($sources.Count -eq 0) { throw 'No NRA PowerShell sources found' }
+          foreach ($source in $sources) {
             $tokens = $null
             $errors = $null
-            [void][System.Management.Automation.Language.Parser]::ParseFile($_.FullName, [ref]$tokens, [ref]$errors)
-            if ($errors.Count) { throw ('PowerShell syntax error in ' + $_.FullName + ': ' + ($errors -join '; ')) }
+            [void][System.Management.Automation.Language.Parser]::ParseFile($source.FullName, [ref]$tokens, [ref]$errors)
+            if ($errors.Count) { throw ('PowerShell syntax error in ' + $source.FullName + ': ' + ($errors -join '; ')) }
           }
